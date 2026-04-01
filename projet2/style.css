@@ -1,0 +1,125 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.head{
+    background-color: rgb(236, 235, 235);
+}
+h2 {
+    color: rgb(6, 63, 4);
+}
+.pr{
+    padding: 20px 0px 20px 30px;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+}
+.menu1{
+    flex: 2;
+    text-align: center;
+}
+a{
+    padding: 5px;
+    color:  rgb(6, 63, 4);
+    text-decoration: none;
+    font-weight: 300;
+}
+.menu2{
+    flex: 1;
+}
+.button{
+    background-color: rgb(196, 190, 190);
+    padding: 5px;
+    border-radius: 15px;
+    border: 1px;
+}
+.image{
+    background-image: url(image/IMG-20260328-WA0016.jpg) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 60vh;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+}
+.im{
+    padding: 40%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+.image1{
+    background: url(image/IMG-20260328-WA0015.jpg);
+}
+.image2{
+    background-image: url(image/IMG-20260328-WA0013.jpg);
+}
+.image3{
+    background-image: url(image/IMG-20260328-WA0014.jpg);
+}
+.image4{
+    background-image: url(image/IMG-20260328-WA0017.jpg);
+}
+.image5{
+    background-image: url(image/IMG-20260328-WA0013.jpg);
+}
+
+.h2{
+    padding: 20px;
+    color: rgb(6, 63, 4);
+}
+.conteneur{
+    display: flex;
+    padding: 0px 20px;
+}
+.image6{
+    background-image: url(image/IMG-20260328-WA0018.jpg);
+    min-width: 300px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 200px;
+}
+.image6, .n ,.nn{
+    flex: 1;
+}
+.n{
+    margin-left: 5px;
+}
+.hh{
+    padding-bottom: 10px;
+}
+.nn{
+    background-color: rgb(236, 219, 196);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 10px;
+}
+.fin{
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+.lettre{
+    background-color: rgb(196, 191, 183);
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}.bouton{
+    width: 160px;
+    border-radius: 15px;
+    background-color: rgb(2, 66, 22);
+    color: white;
+}
